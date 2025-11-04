@@ -31,6 +31,20 @@ rendercv render Nicolas_Panaino_CV_en.yaml -o rendercv_output/en
 
 Los PDF, PNG, Markdown y HTML quedarán en `rendercv_output/es/` y `rendercv_output/en/` respectivamente.
 
+### Scripts de automatización
+
+- `scripts/setup_env.sh`: crea `.venv`, actualiza `pip` e instala `rendercv[full]`.
+- `scripts/render_all.sh [dir_es] [dir_en]`: renderiza ambas versiones (defaults: `rendercv_output/es` y `rendercv_output/en`).
+- `scripts/clean_outputs.sh [dir]`: elimina el directorio de artefactos (default: `rendercv_output`).
+
+Ejemplo de flujo completo:
+
+```bash
+./scripts/setup_env.sh
+./scripts/render_all.sh
+# revisar PDFs en rendercv_output/{es,en}
+```
+
 ## Actualizar contenido
 
 - Editar `aggregated_cv_data.json` para mantener coherencia histórica.
