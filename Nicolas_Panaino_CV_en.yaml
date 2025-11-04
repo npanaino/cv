@@ -118,6 +118,7 @@ design:
     bottom_margin: 1.6cm
     left_margin: 1.6cm
     right_margin: 1.6cm
+    show_last_updated_date: false
   header:
     alignment: left
     name_font_family: "Source Sans 3"
