@@ -130,5 +130,9 @@ design:
     bold: true
   entries:
     date_and_location_width: 4cm
+  entry_types:
+    education_entry:
+      degree_column_template: ""
+      degree_column_width: 0cm
 rendercv_settings:
   date: '2025-02-14'
