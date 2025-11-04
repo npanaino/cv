@@ -16,8 +16,8 @@ cv:
     work_experience:
       - company: "Ualá"
         position: "Senior Full Stack Developer / Technical Lead"
-        start_date: 2021-01
-        end_date: 2023-12
+        start_date: 2021-05
+        end_date: 2023-07
         location: "Buenos Aires (Hybrid)"
         summary: "Led a squad delivering nanoservices and critical journeys for the digital banking app."
         highlights:
@@ -27,7 +27,7 @@ cv:
       - company: "Kin + Carta · Discover Financial Services"
         position: "Technical Consultant / Backup Tech Lead"
         start_date: 2019-10
-        end_date: 2021-01
+        end_date: 2021-04
         location: "Buenos Aires · Remote with USA"
         summary: "Oversaw modernization of credit-servicing portals powered by React, Node.js GraphQL, and Spring Boot microservices on PCF."
         highlights:
@@ -37,7 +37,7 @@ cv:
       - company: "Interaxa · Banco Hipotecario"
         position: "Technical Lead / Senior Full Stack"
         start_date: 2017-09
-        end_date: 2019-09
+        end_date: 2019-10
         location: "Buenos Aires"
         summary: "Led the innovation team for digital banking channels, integrating Java microservices with React front-ends."
         highlights:
@@ -47,7 +47,7 @@ cv:
       - company: "West IT · Citibank"
         position: "Java Backend Developer"
         start_date: 2015-03
-        end_date: 2017-03
+        end_date: 2017-02
         location: "Buenos Aires"
         summary: "Built transactional services and integration APIs for Citi's regional digital banking platform."
         highlights:

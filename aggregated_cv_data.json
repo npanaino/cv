@@ -19,8 +19,8 @@
       "role": "Senior Full Stack Developer / Technical Lead",
       "location": "Buenos Aires, Argentina (Hybrid)",
       "industry": "Fintech",
-      "start_date": "2021-01",
-      "end_date": "2023-12",
+      "start_date": "2021-05",
+      "end_date": "2023-07",
       "summary": "Led a squad delivering nanoservices for digital banking features across onboarding, risk, and servicing flows.",
       "highlights": [
         "Defined AWS reference architectures (ECS, Lambda, DynamoDB, EventBridge) and Infrastructure as Code with Terraform that standardized environments across 15+ services.",
@@ -55,7 +55,7 @@
       "location": "Buenos Aires, Argentina | Remote with USA",
       "industry": "Digital Consulting / Financial Services",
       "start_date": "2019-10",
-      "end_date": "2021-01",
+      "end_date": "2021-04",
       "summary": "Owned platform modernization for credit-product servicing portals built on React, Node.js, and Java microservices.",
       "highlights": [
         "Coordinated architecture decisions across React + Redux UI, Node.js GraphQL gateway, and Spring Boot services deployed on Pivotal Cloud Foundry.",
@@ -87,7 +87,7 @@
       "role": "Technical Lead / Senior Full Stack Developer",
       "location": "Buenos Aires, Argentina",
       "start_date": "2017-09",
-      "end_date": "2019-09",
+      "end_date": "2019-10",
       "summary": "Led the innovation team building omnichannel banking experiences with microservices and React front-ends.",
       "highlights": [
         "Designed Spring Boot microservices integrating with legacy banking cores through event-driven adapters, reducing integration effort for new journeys by 30%.",
@@ -137,7 +137,7 @@
       "role": "Java Backend Developer",
       "location": "Buenos Aires, Argentina",
       "start_date": "2015-03",
-      "end_date": "2017-03",
+      "end_date": "2017-02",
       "summary": "Built transactional services and integration APIs for Citi's digital banking stack.",
       "highlights": [
         "Implemented Spring/Hibernate services and Kony front-end integrations that supported multi-country onboarding flows.",

@@ -16,8 +16,8 @@ cv:
     experiencia_laboral:
       - company: "Ualá"
         position: "Líder Técnico de Desarrollo Full Stack"
-        start_date: 2021-01
-        end_date: 2023-12
+        start_date: 2021-05
+        end_date: 2023-07
         location: "Buenos Aires (Híbrido)"
         summary: "Lideré un equipo responsable de nanoservicios y flujos críticos de la app de banca digital."
         highlights:
@@ -27,7 +27,7 @@ cv:
       - company: "Kin + Carta · Discover Financial Services"
         position: "Consultor Técnico / Líder Técnico de respaldo"
         start_date: 2019-10
-        end_date: 2021-01
+        end_date: 2021-04
         location: "Buenos Aires · Remoto con EE. UU."
         summary: "Responsable de la modernización de portales de crédito construidos con React, Node.js/GraphQL y microservicios Java en PCF."
         highlights:
@@ -37,7 +37,7 @@ cv:
       - company: "Interaxa · Banco Hipotecario"
         position: "Líder Técnico / Desarrollador Full Stack Senior"
         start_date: 2017-09
-        end_date: 2019-09
+        end_date: 2019-10
         location: "Buenos Aires"
         summary: "Lideré el equipo de innovación para canales digitales del banco, integrando microservicios Java con interfaces React."
         highlights:
@@ -47,7 +47,7 @@ cv:
       - company: "West IT · Citibank"
         position: "Desarrollador Backend Java"
         start_date: 2015-03
-        end_date: 2017-03
+        end_date: 2017-02
         location: "Buenos Aires"
         summary: "Desarrollé servicios transaccionales y API de integración para la banca digital regional de Citi."
         highlights:
