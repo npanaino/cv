@@ -72,8 +72,7 @@ cv:
           - "Desarrollé scripts PL/SQL y Shell que estabilizaron procesos batch y despliegues nocturnos."
     educacion:
       - institution: "Instituto de Tecnología ORT"
-        area: "Analista de Sistemas"
-        degree: "Terciario (incompleto)"
+        area: "Analista de Sistemas (terciario incompleto)"
         location: "Buenos Aires"
     habilidades_tecnicas:
       - label: "Cloud y DevOps"

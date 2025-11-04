@@ -72,8 +72,7 @@ cv:
           - "Built PL/SQL modules and Shell scripts that stabilized nightly jobs and reduced manual interventions."
     education:
       - institution: "Instituto de Tecnología ORT"
-        area: "Systems Analyst"
-        degree: "Tertiary (incomplete)"
+        area: "Systems Analyst (tertiary - incomplete)"
         location: "Buenos Aires"
     technical_skills:
       - label: "Cloud & DevOps"
