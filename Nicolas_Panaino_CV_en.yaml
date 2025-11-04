@@ -109,7 +109,7 @@ cv:
           - "Project paused pre-MVP; components remain reusable for future launches."
   sort_entries: none
 design:
-  theme: classic
+  theme: engineeringclassic
   colors:
     text: rgb(25, 25, 25)
   page:
