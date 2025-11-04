@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.3/schema.json
+cv:
+  name: "Nicolás Panaino"
+  headline: "Líder Técnico Full Stack"
+  location: "CABA, Argentina"
+  email: "npanaino@gmail.com"
+  phone: "+54 9 11 6254-7009"
+  social_networks:
+    - network: LinkedIn
+      username: npanaino
+  sections:
+    resumen_profesional:
+      - bullet: "Líder técnico con más de 15 años construyendo plataformas nube-nativa para fintech y banca, especializado en Java, Spring Boot, React, Node.js y arquitecturas de microservicios."
+      - bullet: "Enfocado en diseñar estrategias de CI/CD, infraestructura como código y observabilidad para equipos ágiles, garantizando entregas frecuentes, seguras y trazables."
+      - bullet: "Mentor de equipos multidisciplinarios que conecta objetivos de negocio con hojas de ruta técnicas, elevando estándares de calidad y comunicación ejecutiva."
+    experiencia_laboral:
+      - company: "Ualá"
+        position: "Líder Técnico de Desarrollo Full Stack"
+        start_date: 2021-01
+        end_date: 2023-12
+        location: "Buenos Aires (Híbrido)"
+        summary: "Lideré un equipo responsable de nanoservicios y flujos críticos de la app de banca digital."
+        highlights:
+          - "Estandaricé arquitecturas AWS (ECS, Lambda, EventBridge, DynamoDB) e infraestructura como código con Terraform para más de 15 servicios."
+          - "Implementé flujos de CI/CD en GitHub Actions con pruebas contractuales y escaneos de seguridad, reduciendo el lead time de despliegues de días a horas."
+          - "Formalicé revisiones de código, sesiones de programación en pareja y hojas de ruta técnicas que elevaron la autonomía de seis desarrolladores senior y semisenior."
+      - company: "Kin + Carta · Discover Financial Services"
+        position: "Consultor Técnico / Líder Técnico de respaldo"
+        start_date: 2019-10
+        end_date: 2021-01
+        location: "Buenos Aires · Remoto con EE. UU."
+        summary: "Responsable de la modernización de portales de crédito construidos con React, Node.js/GraphQL y microservicios Java en PCF."
+        highlights:
+          - "Alineé decisiones de arquitectura entre frontend React + Redux, gateway Node.js y servicios Spring Boot desplegados en Pivotal Cloud Foundry."
+          - "Definí pipelines Gradle/Jenkins con banderas de funcionalidad y despliegues blue-green, llevando la cadencia de lanzamientos a dos por mes."
+          - "Actué como enlace técnico con producto en EE. UU., gestionando estimaciones, riesgos y el trabajo de un equipo distribuido de nueve personas."
+      - company: "Interaxa · Banco Hipotecario"
+        position: "Líder Técnico / Desarrollador Full Stack Senior"
+        start_date: 2017-09
+        end_date: 2019-09
+        location: "Buenos Aires"
+        summary: "Lideré el equipo de innovación para canales digitales del banco, integrando microservicios Java con interfaces React."
+        highlights:
+          - "Diseñé microservicios Spring Boot con adaptadores orientados a eventos hacia sistemas core, acortando en 30% los tiempos de integración de nuevos flujos."
+          - "Automaticé despliegues en OpenShift con pipelines Maven + Jenkins y métricas de calidad (Sonar, pruebas de contrato)."
+          - "Facilité descubrimiento técnico y mapeo de historias con negocio para definir OKR y hojas de ruta trimestrales."
+      - company: "West IT · Citibank"
+        position: "Desarrollador Backend Java"
+        start_date: 2015-03
+        end_date: 2017-03
+        location: "Buenos Aires"
+        summary: "Desarrollé servicios transaccionales y API de integración para la banca digital regional de Citi."
+        highlights:
+          - "Construí servicios Spring/Hibernate y flujos Kony que soportaron onboarding multipaís y alta disponibilidad."
+          - "Introduje pipelines Jenkins y suites de regresión automatizadas, reduciendo en 40% el tiempo operacional de cada lanzamiento."
+      - company: "Capgemini"
+        position: "Analista Programador Java"
+        start_date: 2009-08
+        end_date: 2014-10
+        location: "Buenos Aires"
+        summary: "Participé en proyectos para Isban, BBVA, Orange y La Caixa, combinando desarrollo Java web y componentes COBOL/DB2 en mainframe."
+        highlights:
+          - "Implementé módulos Spring/Struts, APIs REST y frontends JSP/JavaScript para canales financieros de alto volumen."
+          - "Coordiné un equipo de soporte para Orange, gestionando capacitación, incidentes y reportes de SLA."
+      - company: "IBM Argentina · Telefónica"
+        position: "Programador PL/SQL y Shell"
+        start_date: 2007-12
+        end_date: 2009-04
+        location: "Buenos Aires"
+        summary: "Automatización y soporte de paquetes OSS/BSS en entornos mainframe y Unix para el proyecto COTA."
+        highlights:
+          - "Desarrollé scripts PL/SQL y Shell que estabilizaron procesos batch y despliegues nocturnos."
+    educacion:
+      - institution: "Instituto de Tecnología ORT"
+        area: "Analista de Sistemas"
+        degree: "Terciario (incompleto)"
+        location: "Buenos Aires"
+    habilidades_tecnicas:
+      - label: "Cloud y DevOps"
+        details: "AWS, GCP, Terraform, OpenShift, PCF, Docker, Kubernetes, GitHub Actions, Jenkins, SonarQube"
+      - label: "Arquitectura Backend"
+        details: "Java, Spring Boot, Maven, Gradle, Node.js, GraphQL, REST, patrones DDD, arquitecturas orientadas a eventos"
+      - label: "Experiencia Frontend"
+        details: "React, Next.js, Redux, Angular, Ionic, TypeScript"
+      - label: "Datos e Integración"
+        details: "PostgreSQL, SQL Server, Oracle, MariaDB, MongoDB, Redis, Kafka/EventBridge"
+      - label: "IA y Automatización"
+        details: "Ingeniería de prompts con OpenAI/Codex, agentes LangChain, automatización con n8n, integración de LLM con APIs, evaluación de modelos"
+    habilidades_blandas:
+      - label: "Resolución de Problemas"
+        details: "Respuesta estructurada ante incidentes críticos y definición de planes de contingencia."
+      - label: "Pensamiento Analítico y Crítico"
+        details: "Traducción de métricas de negocio en decisiones técnicas y priorización de deuda."
+      - label: "Creatividad"
+        details: "Diseño de soluciones innovadoras para acelerar el descubrimiento y el prototipado."
+      - label: "Comunicación"
+        details: "Narrativa ejecutiva, facilitación de talleres y retroalimentación continua al equipo."
+      - label: "Adaptabilidad"
+        details: "Capacidad para rotar entre trabajo práctico y liderazgo estratégico según la necesidad."
+      - label: "Mentoría y Coaching"
+        details: "Planes de crecimiento individual, programación en pareja y comunidades de práctica."
+    proyectos_destacados:
+      - name: "Wami — Fundador / Líder Técnico"
+        start_date: 2023-01
+        end_date: 2024-02
+        summary: "App para ordenar y pagar en restaurantes vía QR."
+        highlights:
+          - "Arquitectura multi-tenant con Next.js, Node.js, PostgreSQL, Docker, Fly.io y Vercel."
+          - "Diseñé flujos de pedidos, integraciones de pagos y tableros administrativos end-to-end."
+          - "Proyecto pausado antes del MVP, reutilizando componentes para futuros productos."
+  sort_entries: none
+design:
+  theme: classic
+  colors:
+    text: rgb(25, 25, 25)
+  page:
+    size: a4
+    top_margin: 1.6cm
+    bottom_margin: 1.6cm
+    left_margin: 1.6cm
+    right_margin: 1.6cm
+  header:
+    alignment: left
+    name_font_family: "Source Sans 3"
+    name_font_size: 30pt
+    connections_font_family: "Source Sans 3"
+  section_titles:
+    font_family: "Source Sans 3"
+    font_size: 1.3em
+    line_thickness: 0.6pt
+    bold: true
+  entries:
+    date_and_location_width: 4cm
+rendercv_settings:
+  date: '2025-02-14'

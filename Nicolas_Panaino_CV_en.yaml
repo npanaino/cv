@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.3/schema.json
+cv:
+  name: "Nicolás Panaino"
+  headline: "Technical Lead | Full Stack Architect"
+  location: "CABA, Argentina"
+  email: "npanaino@gmail.com"
+  phone: "+54 9 11 6254-7009"
+  social_networks:
+    - network: LinkedIn
+      username: npanaino
+  sections:
+    professional_summary:
+      - bullet: "Technical lead with 15+ years building cloud-native products for fintech and banking, blending Java/Spring mastery with React, Node.js, and microservices architecture."
+      - bullet: "Designs CI/CD strategies, infrastructure-as-code, and observability guardrails so agile squads ship resilient releases fast."
+      - bullet: "Hands-on mentor who connects product goals with engineering roadmaps and elevates team autonomy through coaching and clear communication."
+    work_experience:
+      - company: "Ualá"
+        position: "Senior Full Stack Developer / Technical Lead"
+        start_date: 2021-01
+        end_date: 2023-12
+        location: "Buenos Aires (Hybrid)"
+        summary: "Led a squad delivering nanoservices and critical journeys for the digital banking app."
+        highlights:
+          - "Standardized AWS reference architectures (ECS, Lambda, EventBridge, DynamoDB) and Terraform IaC across 15+ services."
+          - "Rolled out GitHub Actions pipelines with contract tests and security scans, shrinking deployment lead time from days to hours."
+          - "Institutionalized code reviews, pairing, and technical roadmaps that boosted autonomy across six senior/semi-senior engineers."
+      - company: "Kin + Carta · Discover Financial Services"
+        position: "Technical Consultant / Backup Tech Lead"
+        start_date: 2019-10
+        end_date: 2021-01
+        location: "Buenos Aires · Remote with USA"
+        summary: "Oversaw modernization of credit-servicing portals powered by React, Node.js GraphQL, and Spring Boot microservices on PCF."
+        highlights:
+          - "Aligned architecture decisions across the React+Redux UI, Node.js gateway, and Spring Boot services deployed on Pivotal Cloud Foundry."
+          - "Defined Gradle/Jenkins pipelines with feature flags and blue-green deployments, enabling a bi-weekly release cadence."
+          - "Acted as technical liaison with US product, owning estimation, risk, and delivery for a nine-person distributed squad."
+      - company: "Interaxa · Banco Hipotecario"
+        position: "Technical Lead / Senior Full Stack"
+        start_date: 2017-09
+        end_date: 2019-09
+        location: "Buenos Aires"
+        summary: "Led the innovation team for digital banking channels, integrating Java microservices with React front-ends."
+        highlights:
+          - "Designed Spring Boot microservices with event-driven adapters into legacy cores, reducing integration timelines by 30%."
+          - "Automated OpenShift deployments via Maven + Jenkins pipelines with Sonar quality gates and contract testing."
+          - "Facilitated story mapping and technical discovery with business stakeholders to define quarterly OKRs and roadmaps."
+      - company: "West IT · Citibank"
+        position: "Java Backend Developer"
+        start_date: 2015-03
+        end_date: 2017-03
+        location: "Buenos Aires"
+        summary: "Built transactional services and integration APIs for Citi's regional digital banking platform."
+        highlights:
+          - "Delivered Spring/Hibernate services and Kony-based flows supporting multi-country onboarding and servicing journeys."
+          - "Introduced Jenkins pipelines and automated regression suites, cutting release operations effort by 40%."
+      - company: "Capgemini"
+        position: "Java Analyst Programmer"
+        start_date: 2009-08
+        end_date: 2014-10
+        location: "Buenos Aires"
+        summary: "Developed Java web apps and mainframe components for Isban, BBVA, Orange, and La Caixa in banking and telecom programs."
+        highlights:
+          - "Implemented Spring/Struts modules, REST APIs, and JSP/JavaScript front-ends for high-volume financial channels."
+          - "Coordinated an Orange provisioning support team, handling onboarding, incident triage, and SLA reporting."
+      - company: "IBM Argentina · Telefónica"
+        position: "PL/SQL & Shell Developer"
+        start_date: 2007-12
+        end_date: 2009-04
+        location: "Buenos Aires"
+        summary: "Automated OSS/BSS package deployments and batch processes for the COTA program."
+        highlights:
+          - "Built PL/SQL modules and Shell scripts that stabilized nightly jobs and reduced manual interventions."
+    education:
+      - institution: "Instituto de Tecnología ORT"
+        area: "Systems Analyst"
+        degree: "Tertiary (incomplete)"
+        location: "Buenos Aires"
+    technical_skills:
+      - label: "Cloud & DevOps"
+        details: "AWS, GCP, Terraform, OpenShift, PCF, Docker, Kubernetes, GitHub Actions, Jenkins, SonarQube"
+      - label: "Backend"
+        details: "Java, Spring Boot, Maven, Gradle, Node.js, GraphQL, REST, DDD patterns, event-driven"
+      - label: "Frontend"
+        details: "React, Next.js, Redux, Angular, Ionic, TypeScript"
+      - label: "Data & Integration"
+        details: "PostgreSQL, SQL Server, Oracle, MariaDB, MongoDB, Redis, Kafka/EventBridge"
+      - label: "AI & Automation"
+        details: "Prompt engineering with OpenAI/Codex, LangChain agents, n8n automation, LLM-to-API integration, model evaluation"
+    soft_skills:
+      - label: "Problem Solving"
+        details: "Structured incident response and contingency planning for critical systems."
+      - label: "Analytical & Critical Thinking"
+        details: "Connects KPIs with technical trade-offs to prioritize debt and new capabilities."
+      - label: "Creativity"
+        details: "Rapid ideation and prototyping to unlock product discoveries."
+      - label: "Communication"
+        details: "Executive storytelling, workshop facilitation, and feedback loops with squads."
+      - label: "Adaptability"
+        details: "Moves between hands-on development and strategic leadership as context shifts."
+      - label: "Mentoring & Coaching"
+        details: "Growth plans, pair programming, and communities of practice."
+    featured_projects:
+      - name: "Wami — Founder / Tech Lead"
+        start_date: 2023-01
+        end_date: 2024-02
+        summary: "QR-based ordering and payment app for restaurants."
+        highlights:
+          - "Multi-tenant architecture with Next.js, Node.js, PostgreSQL, Docker, Fly.io, and Vercel."
+          - "Designed ordering flows, payment integrations, and admin dashboards end-to-end."
+          - "Project paused pre-MVP; components remain reusable for future launches."
+  sort_entries: none
+design:
+  theme: classic
+  colors:
+    text: rgb(25, 25, 25)
+  page:
+    size: a4
+    top_margin: 1.6cm
+    bottom_margin: 1.6cm
+    left_margin: 1.6cm
+    right_margin: 1.6cm
+  header:
+    alignment: left
+    name_font_family: "Source Sans 3"
+    name_font_size: 30pt
+    connections_font_family: "Source Sans 3"
+  section_titles:
+    font_family: "Source Sans 3"
+    font_size: 1.3em
+    line_thickness: 0.6pt
+    bold: true
+  entries:
+    date_and_location_width: 4cm
+rendercv_settings:
+  date: '2025-02-14'

@@ -1,0 +1,340 @@
+{
+  "personal_info": {
+    "full_name": "Nicolás Panaino",
+    "headline": "Technical Lead | Senior Full Stack Engineer",
+    "location": "CABA, Argentina",
+    "phone": "+54 9 11 6254-7009",
+    "email": "npanaino@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/npanaino/"
+  },
+  "professional_summary": "Technical leader with 15+ years delivering cloud-native solutions across fintech, banking, and telecom. Blends deep Java/Spring expertise with front-end experience in React and Node ecosystems to orchestrate scalable microservices, resilient CI/CD pipelines, and agile delivery. Proven ability to mentor squads, align architecture with business KPIs, and keep quality high through code reviews, automation, and DevSecOps practices.",
+  "value_proposition": [
+    "Guides multidisciplinary squads through discovery, delivery, and operations, balancing architectural runway with incremental releases.",
+    "Builds pragmatic governance for CI/CD, testing, and observability so that teams deploy confidently multiple times per day.",
+    "Fluent translating business requirements into technical roadmaps for payments, onboarding, and customer-servicing journeys."
+  ],
+  "experience": [
+    {
+      "company": "Ualá",
+      "role": "Senior Full Stack Developer / Technical Lead",
+      "location": "Buenos Aires, Argentina (Hybrid)",
+      "industry": "Fintech",
+      "start_date": "2021-01",
+      "end_date": "2023-12",
+      "summary": "Led a squad delivering nanoservices for digital banking features across onboarding, risk, and servicing flows.",
+      "highlights": [
+        "Defined AWS reference architectures (ECS, Lambda, DynamoDB, EventBridge) and Infrastructure as Code with Terraform that standardized environments across 15+ services.",
+        "Implemented GitHub Actions pipelines with automated quality gates, improving deployment lead time from days to hours and reducing rollbacks.",
+        "Partnered with QA automation to embed contract testing and synthetic monitoring, which cut post-release defects in critical APIs.",
+        "Mentored six engineers through pair programming, code reviews, and growth plans focused on clean code and secure coding practices."
+      ],
+      "tech_stack": [
+        "Java",
+        "Spring Boot",
+        "Node.js",
+        "React",
+        "AWS",
+        "Terraform",
+        "GitHub Actions",
+        "Docker",
+        "Kubernetes",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "methodologies": [
+        "Scrum",
+        "Pair Programming",
+        "Domain-Driven Design",
+        "CI/CD",
+        "Code Review"
+      ]
+    },
+    {
+      "company": "Kin + Carta (Discover Financial Services)",
+      "role": "Technical Consultant / Backup Tech Lead",
+      "location": "Buenos Aires, Argentina | Remote with USA",
+      "industry": "Digital Consulting / Financial Services",
+      "start_date": "2019-10",
+      "end_date": "2021-01",
+      "summary": "Owned platform modernization for credit-product servicing portals built on React, Node.js, and Java microservices.",
+      "highlights": [
+        "Coordinated architecture decisions across React + Redux UI, Node.js GraphQL gateway, and Spring Boot services deployed on Pivotal Cloud Foundry.",
+        "Instituted trunk-based development, feature toggles, and blue/green deployments via Jenkins and Gradle pipelines, lifting release cadence to bi-weekly.",
+        "Acted as liaison with US-based product owners to scope technical epics, estimate delivery, and manage a nine-person distributed squad.",
+        "Conducted code reviews focused on performance, accessibility, and resilience, decreasing production incidents on the portfolio."
+      ],
+      "tech_stack": [
+        "React",
+        "Redux",
+        "Node.js",
+        "GraphQL",
+        "Java",
+        "Spring Boot",
+        "MariaDB",
+        "Gradle",
+        "Jenkins",
+        "PCF"
+      ],
+      "methodologies": [
+        "Agile",
+        "Scrum",
+        "CI/CD",
+        "Architecture Governance"
+      ]
+    },
+    {
+      "company": "Interaxa (Banco Hipotecario)",
+      "role": "Technical Lead / Senior Full Stack Developer",
+      "location": "Buenos Aires, Argentina",
+      "start_date": "2017-09",
+      "end_date": "2019-09",
+      "summary": "Led the innovation team building omnichannel banking experiences with microservices and React front-ends.",
+      "highlights": [
+        "Designed Spring Boot microservices integrating with legacy banking cores through event-driven adapters, reducing integration effort for new journeys by 30%.",
+        "Implemented OpenShift deployment strategy with Maven + Jenkins pipelines and Sonar quality gates.",
+        "Introduced Story Mapping and technical discovery workshops with stakeholders, clarifying scope and roadmaps for quarterly OKRs.",
+        "Upskilled developers on React/Redux best practices and backend performance profiling."
+      ],
+      "tech_stack": [
+        "Java",
+        "Spring Boot",
+        "Hibernate",
+        "Log4j",
+        "React",
+        "Redux",
+        "SQL Server",
+        "OpenShift",
+        "Git",
+        "Maven"
+      ],
+      "methodologies": [
+        "Scrum",
+        "Microservices Architecture",
+        "QA Collaboration"
+      ]
+    },
+    {
+      "company": "Freelance Consulting",
+      "role": "Full Stack Engineer",
+      "location": "Buenos Aires, Argentina",
+      "start_date": "2017-03",
+      "end_date": "2017-08",
+      "summary": "Delivered an end-to-end mobile ordering MVP for an SMB client using a JavaScript stack.",
+      "highlights": [
+        "Captured requirements, defined backlog, and shipped a hybrid mobile app with Angular + Ionic backed by Node.js and MongoDB.",
+        "Set up CI scripts and release automation for Android builds, enabling the client to validate features with pilot customers within four months."
+      ],
+      "tech_stack": [
+        "Angular",
+        "Ionic",
+        "Node.js",
+        "MongoDB",
+        "Firebase"
+      ]
+    },
+    {
+      "company": "West IT (Citibank)",
+      "role": "Java Backend Developer",
+      "location": "Buenos Aires, Argentina",
+      "start_date": "2015-03",
+      "end_date": "2017-03",
+      "summary": "Built transactional services and integration APIs for Citi's digital banking stack.",
+      "highlights": [
+        "Implemented Spring/Hibernate services and Kony front-end integrations that supported multi-country onboarding flows.",
+        "Adopted Jenkins pipelines and automated regression suites, cutting manual deployment time by 40%.",
+        "Explored Node.js and Angular micro-frontends to accelerate internal tooling proof-of-concepts."
+      ],
+      "tech_stack": [
+        "Java",
+        "Spring",
+        "Hibernate",
+        "Log4j",
+        "Oracle",
+        "WebSphere",
+        "Maven",
+        "Jenkins",
+        "Kony",
+        "Node.js",
+        "Angular"
+      ]
+    },
+    {
+      "company": "Elipgo Technology",
+      "role": "Software Engineer",
+      "location": "Buenos Aires, Argentina",
+      "start_date": "2014-10",
+      "end_date": "2015-03",
+      "summary": "Developed a web/mobile IP video-surveillance platform.",
+      "highlights": [
+        "Created Struts/Hibernate services and JSP front-ends to manage camera provisioning, alerts, and dashboards.",
+        "Stabilized production deployments on JBoss and introduced automated smoke tests for each release."
+      ],
+      "tech_stack": [
+        "Java",
+        "Struts",
+        "Hibernate",
+        "JSP",
+        "JavaScript",
+        "JBoss",
+        "MySQL"
+      ]
+    },
+    {
+      "company": "Capgemini",
+      "role": "Java Analyst Programmer",
+      "location": "Buenos Aires, Argentina",
+      "start_date": "2009-08",
+      "end_date": "2014-10",
+      "summary": "Worked across banking and telecom clients (Isban, BBVA, Orange, La Caixa) delivering full-stack features on Java and COBOL stacks.",
+      "highlights": [
+        "Developed Java web applications (Spring, Struts, JSP) and mainframe components (COBOL, DB2, PL/1) for high-volume financial systems.",
+        "Coordinated a small support team for Orange provisioning services, handling training, incident triage, and SLA reporting.",
+        "Completed corporate trainings on communication, time management, and automation that later informed leadership style."
+      ],
+      "tech_stack": [
+        "Java",
+        "Spring",
+        "Struts",
+        "JSP",
+        "JavaScript",
+        "Oracle",
+        "WebSphere",
+        "COBOL",
+        "DB2",
+        "Mainframe",
+        "PL/1"
+      ],
+      "methodologies": [
+        "ITIL",
+        "Agile",
+        "Waterfall"
+      ]
+    },
+    {
+      "company": "IBM Argentina (Telefónica)",
+      "role": "Programmer PL/SQL & Shell",
+      "location": "Buenos Aires, Argentina",
+      "start_date": "2007-12",
+      "end_date": "2009-04",
+      "summary": "Early-career developer in telecom OSS/BSS initiatives.",
+      "highlights": [
+        "Automated package deployments and incident resolution scripts for mainframe and Unix environments.",
+        "Delivered PL/SQL modules and shell scripts for the COTA project, improving data processing reliability."
+      ],
+      "tech_stack": [
+        "PL/SQL",
+        "Shell",
+        "HPS",
+        "Oracle",
+        "Mainframe"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Wami",
+      "role": "Founder / Technical Lead",
+      "timeline": "2023-01 – 2024-02",
+      "summary": "Self-funded app to order and pay at restaurants via QR.",
+      "highlights": [
+        "Shipped multi-tenant architecture with Next.js, Node.js, PostgreSQL, Docker, Fly.io, and Vercel.",
+        "Designed ordering workflow, payment integrations, and admin dashboards.",
+        "Paused pre-MVP for personal reasons but reusable components remain available for future ventures."
+      ],
+      "tech_stack": [
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "Docker",
+        "Fly.io",
+        "Vercel",
+        "Git"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Instituto de Tecnología ORT",
+      "program": "Analista de Sistemas",
+      "level": "Terciario (incompleto)",
+      "location": "Buenos Aires"
+    }
+  ],
+  "skills": {
+    "technical_skills": {
+      "cloud_and_platforms": [
+        "AWS",
+        "GCP",
+        "Terraform",
+        "OpenShift",
+        "PCF",
+        "Docker",
+        "Kubernetes"
+      ],
+      "backend": [
+        "Java",
+        "Spring Boot",
+        "Maven",
+        "Gradle",
+        "Node.js",
+        "GraphQL",
+        "REST",
+        "Microservices",
+        "Event-driven Design"
+      ],
+      "frontend": [
+        "React",
+        "Next.js",
+        "Redux",
+        "Angular",
+        "Ionic",
+        "TypeScript"
+      ],
+      "data_and_integration": [
+        "PostgreSQL",
+        "SQL Server",
+        "Oracle",
+        "MariaDB",
+        "MongoDB",
+        "Redis",
+        "Kafka",
+        "EventBridge"
+      ],
+      "devops": [
+        "GitHub Actions",
+        "Jenkins",
+        "SonarQube",
+        "Git",
+        "GitFlow",
+        "Trunk-Based Development"
+      ],
+      "ai_and_automation": [
+        "Prompt engineering con OpenAI / Codex",
+        "Diseño de agentes con LangChain",
+        "Automatización de flujos con n8n",
+        "Integración de LLMs con APIs empresariales",
+        "Evaluación y hardening de modelos LLM"
+      ]
+    },
+    "soft_skills": [
+      "Problem Solving",
+      "Analytical & Critical Thinking",
+      "Technical Storytelling",
+      "Creativity",
+      "Mentoring & Coaching",
+      "Stakeholder Communication",
+      "Adaptability",
+      "Decision-Making under pressure"
+    ]
+  },
+  "languages": [
+    {
+      "language": "Spanish",
+      "proficiency": "Native"
+    },
+    {
+      "language": "English",
+      "proficiency": "Intermediate (B2 FIRST)"
+    }
+  ]
+}
